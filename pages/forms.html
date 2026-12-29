@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forms — CSE6 Web Lab</title>
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">WD</span>
+        <span>CSE6 Web Lab</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">Menu</label>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="components.html">Components</a>
+        <a href="layouts.html">Layouts</a>
+        <a href="forms.html" aria-current="page">Forms</a>
+        <a href="tables.html">Tables</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="typography.html">Typography</a>
+        <a href="animations.html">Animations</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-sub">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb mb-4">
+          <li><a href="../index.html">Home</a></li>
+          <li aria-current="page">Forms</li>
+        </ol>
+      </nav>
+      <h1>Accessible HTML5 Forms</h1>
+      <p class="hero-subtitle mt-2">Structured fieldsets, native validation styles via <code>:user-valid</code> / <code>:user-invalid</code>, toggles, and radio cards.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container-narrow">
+      <form class="flex-col gap-6" action="#" method="get">
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Student Registration</legend>
+          <div class="form-grid mt-4">
+            <div class="form-field">
+              <label for="full-name" class="form-label">Full Name</label>
+              <input id="full-name" name="fullName" type="text" class="form-input" placeholder="Aarav Sharma" required />
+            </div>
+            <div class="form-field">
+              <label for="roll-no" class="form-label">Roll Number</label>
+              <input id="roll-no" name="rollNo" type="text" class="form-input" placeholder="CSE6-042" pattern="[A-Za-z0-9-]{4,12}" required />
+              <span class="form-hint">4–12 letters, digits, or hyphens</span>
+            </div>
+            <div class="form-field">
+              <label for="email" class="form-label">Email Address</label>
+              <input id="email" name="email" type="email" class="form-input" placeholder="student@example.edu" required />
+            </div>
+            <div class="form-field">
+              <label for="track" class="form-label">Lab Track</label>
+              <select id="track" name="track" class="form-select">
+                <option value="css">CSS Grid &amp; Responsive Design</option>
+                <option value="a11y">Semantic HTML &amp; Accessibility</option>
+                <option value="motion">CSS Animations &amp; Micro-interactions</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="bio" class="form-label">Project Idea</label>
+              <textarea id="bio" name="bio" class="form-textarea" placeholder="Describe your HTML5 &amp; CSS3 project..."></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: none; padding-top: 0;">
+        <span>CSE6 Web Lab</span>
+        <a href="../index.html" class="link">&larr; Back to Home</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
