@@ -77,6 +77,53 @@
           </div>
         </fieldset>
 
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Submission Mode</legend>
+          <div class="radio-cards mt-4">
+            <label class="radio-card">
+              <input type="radio" name="mode" value="solo" checked />
+              <span class="radio-card-body">
+                <strong>Individual</strong>
+                <span class="text-xs text-muted">Single author repository</span>
+              </span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="mode" value="pair" />
+              <span class="radio-card-body">
+                <strong>Pair Project</strong>
+                <span class="text-xs text-muted">2 classmates collaborating</span>
+              </span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="mode" value="team" />
+              <span class="radio-card-body">
+                <strong>Team</strong>
+                <span class="text-xs text-muted">Up to 4 contributors</span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend class="form-legend">Preferences</legend>
+          <div class="flex-col gap-4 mt-4">
+            <label class="switch">
+              <input type="checkbox" checked />
+              <span class="switch-track"></span>
+              <span>Include responsive print stylesheet</span>
+            </label>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="switch-track"></span>
+              <span>Request accessibility review feedback</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="btn-group">
+          <button type="submit" class="btn btn-primary btn-lg">Submit Registration</button>
+          <button type="reset" class="btn btn-outline btn-lg">Reset Form</button>
+        </div>
       </form>
     </div>
   </main>
@@ -84,8 +131,8 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top: 0; border-top: none; padding-top: 0;">
-        <span>CSE6 Web Lab</span>
-        <a href="../index.html" class="link">&larr; Back to Home</a>
+        <span>CSE6 Web Lab • Forms</span>
+        <a href="../index.html" class="link">← Back to Home</a>
       </div>
     </div>
   </footer>
