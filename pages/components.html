@@ -81,6 +81,73 @@
         </div>
       </section>
 
+      <section class="surface p-6">
+        <h2 class="mb-4">Pure-CSS Tabs</h2>
+        <div class="tabs">
+          <input type="radio" name="demo-tab" id="tab-1" checked />
+          <label for="tab-1" class="tab-label">HTML Structure</label>
+          <div class="tab-panel">
+            <p>Use semantic tags such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code> to give documents clear meaning.</p>
+          </div>
+
+          <input type="radio" name="demo-tab" id="tab-2" />
+          <label for="tab-2" class="tab-label">CSS Selectors</label>
+          <div class="tab-panel">
+            <p>These tabs combine hidden radio inputs with the <code>:checked</code> pseudo-class and adjacent sibling combinator (<code>+</code>).</p>
+          </div>
+
+          <input type="radio" name="demo-tab" id="tab-3" />
+          <label for="tab-3" class="tab-label">Accessibility</label>
+          <div class="tab-panel">
+            <p>Native labels expand clickable hit targets and link each control cleanly to its input element.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="surface p-6">
+        <h2 class="mb-4">Accordion &amp; Progress Bars</h2>
+        <div class="grid grid-2">
+          <div class="accordion">
+            <details class="accordion-item" open>
+              <summary>How does this accordion work?</summary>
+              <div class="accordion-body">It uses the native HTML5 <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> elements styled with CSS.</div>
+            </details>
+            <details class="accordion-item">
+              <summary>Is it keyboard accessible?</summary>
+              <div class="accordion-body">Yes! Native disclosure widgets support Enter, Space, and screen reader state announcements automatically.</div>
+            </details>
+            <details class="accordion-item">
+              <summary>Does it print cleanly?</summary>
+              <div class="accordion-body">Our <code>print.css</code> stylesheet removes shadows and interactive overlays on paper.</div>
+            </details>
+          </div>
+
+          <div class="flex-col gap-4 justify-center">
+            <div>
+              <div class="flex justify-between text-sm mb-2">
+                <span class="font-semibold">HTML5 Semantics</span>
+                <span class="text-muted">95%</span>
+              </div>
+              <div class="progress"><div class="progress-bar progress-bar--success" style="width: 95%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-2">
+                <span class="font-semibold">CSS Grid &amp; Flexbox</span>
+                <span class="text-muted">82%</span>
+              </div>
+              <div class="progress"><div class="progress-bar" style="width: 82%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-2">
+                <span class="font-semibold">Responsive Polish</span>
+                <span class="text-muted">68%</span>
+              </div>
+              <div class="progress"><div class="progress-bar progress-bar--warning" style="width: 68%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </div>
   </main>
 
