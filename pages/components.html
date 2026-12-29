@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Components — CSE6 Web Lab</title>
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">WD</span>
+        <span>CSE6 Web Lab</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">Menu</label>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="components.html" aria-current="page">Components</a>
+        <a href="layouts.html">Layouts</a>
+        <a href="forms.html">Forms</a>
+        <a href="tables.html">Tables</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="typography.html">Typography</a>
+        <a href="animations.html">Animations</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-sub">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb mb-4">
+          <li><a href="../index.html">Home</a></li>
+          <li aria-current="page">Components</li>
+        </ol>
+      </nav>
+      <h1>UI Components Library</h1>
+      <p class="hero-subtitle mt-2">Reusable buttons, status badges, contextual alerts, pure-CSS tabs, accordions, modals, and tooltips.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container flex-col gap-8">
+      <section class="surface p-6">
+        <h2 class="mb-4">Buttons</h2>
+        <div class="btn-group mb-4">
+          <button type="button" class="btn btn-primary">Primary</button>
+          <button type="button" class="btn btn-secondary">Secondary</button>
+          <button type="button" class="btn btn-outline">Outline</button>
+          <button type="button" class="btn btn-ghost">Ghost</button>
+          <button type="button" class="btn btn-danger">Danger</button>
+          <button type="button" class="btn btn-primary" disabled>Disabled</button>
+        </div>
+        <div class="btn-group">
+          <button type="button" class="btn btn-primary btn-sm">Small</button>
+          <button type="button" class="btn btn-primary">Default</button>
+          <button type="button" class="btn btn-primary btn-lg">Large</button>
+          <button type="button" class="btn btn-outline btn-pill">Pill Button</button>
+        </div>
+      </section>
+
+      <section class="surface p-6">
+        <h2 class="mb-4">Badges &amp; Alerts</h2>
+        <div class="flex flex-wrap gap-3 mb-6">
+          <span class="badge badge-primary">HTML5</span>
+          <span class="badge badge-secondary">CSS3</span>
+          <span class="badge badge-success">Completed</span>
+          <span class="badge badge-warning">In Review</span>
+          <span class="badge badge-danger">Blocked</span>
+          <span class="badge badge-neutral">Draft</span>
+        </div>
+        <div class="flex-col gap-3">
+          <div class="alert alert-info"><strong>Info:</strong> All interactive patterns on this page run without JavaScript.</div>
+          <div class="alert alert-success"><strong>Success:</strong> Dark mode tokens adapt automatically via <code>prefers-color-scheme</code>.</div>
+          <div class="alert alert-warning"><strong>Warning:</strong> Keyboard focus styles should always remain clearly visible.</div>
+          <div class="alert alert-danger"><strong>Error:</strong> Missing alt text or low contrast reduces accessibility.</div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: none; padding-top: 0;">
+        <span>CSE6 Web Lab</span>
+        <a href="../index.html" class="link">&larr; Back to Home</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
