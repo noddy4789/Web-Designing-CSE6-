@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tables &amp; Pricing — CSE6 Web Lab</title>
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">WD</span>
+        <span>CSE6 Web Lab</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">Menu</label>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="components.html">Components</a>
+        <a href="layouts.html">Layouts</a>
+        <a href="forms.html">Forms</a>
+        <a href="tables.html" aria-current="page">Tables</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="typography.html">Typography</a>
+        <a href="animations.html">Animations</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-sub">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb mb-4">
+          <li><a href="../index.html">Home</a></li>
+          <li aria-current="page">Tables &amp; Pricing</li>
+        </ol>
+      </nav>
+      <h1>Data Tables &amp; Pricing Plans</h1>
+      <p class="hero-subtitle mt-2">Horizontally scrollable tables with semantic captions, tabular numerals, and a responsive plan comparison grid.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container flex-col gap-8">
+      <section>
+        <h2 class="mb-4">CSE6 Weekly Schedule</h2>
+        <div class="table-wrap">
+          <table class="table">
+            <caption class="sr-only">Weekly CSE6 Web Designing schedule</caption>
+            <thead>
+              <tr>
+                <th scope="col">Day</th>
+                <th scope="col">09:30 – 10:30</th>
+                <th scope="col">10:45 – 11:45</th>
+                <th scope="col">12:00 – 01:00</th>
+                <th scope="col">02:00 – 04:00</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Monday</th>
+                <td><span class="table-slot-theory">HTML5 Semantics</span></td>
+                <td>CSS Box Model</td>
+                <td>Typography</td>
+                <td><span class="table-slot-lab">Web Lab I</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Wednesday</th>
+                <td>Flexbox</td>
+                <td><span class="table-slot-theory">CSS Grid</span></td>
+                <td>Accessibility</td>
+                <td><span class="table-slot-lab">Web Lab II</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Friday</th>
+                <td>Forms &amp; Tables</td>
+                <td>Responsive Media</td>
+                <td><span class="table-slot-theory">CSS Animations</span></td>
+                <td><span class="table-slot-lab">Project Studio</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="mb-4">Assignment Tracker</h2>
+        <div class="table-wrap">
+          <table class="table table-striped">
+            <thead>
+              <tr>
+                <th scope="col">Lab #</th>
+                <th scope="col">Topic</th>
+                <th scope="col">Status</th>
+                <th scope="col" class="table-num">Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-mono">LAB-01</td>
+                <td>Semantic Resume Page</td>
+                <td><span class="badge badge-success">Submitted</span></td>
+                <td class="table-num">96 / 100</td>
+              </tr>
+              <tr>
+                <td class="font-mono">LAB-02</td>
+                <td>Responsive Grid Portfolio</td>
+                <td><span class="badge badge-success">Submitted</span></td>
+                <td class="table-num">94 / 100</td>
+              </tr>
+              <tr>
+                <td class="font-mono">LAB-03</td>
+                <td>Accessible Registration Form</td>
+                <td><span class="badge badge-warning">In Review</span></td>
+                <td class="table-num">—</td>
+              </tr>
+              <tr>
+                <td class="font-mono">LAB-04</td>
+                <td>Pure-CSS Interactive UI Kit</td>
+                <td><span class="badge badge-primary">Active</span></td>
+                <td class="table-num">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="mb-6">Hosting Plan Comparison</h2>
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <div>
+              <h3>Starter</h3>
+              <p class="text-sm mt-2">Static class assignments and notes.</p>
+            </div>
+            <div class="pricing-price">$0 <span>/ month</span></div>
+            <ul class="pricing-features">
+              <li>Static HTML &amp; CSS hosting</li>
+              <li>Custom subdomain</li>
+              <li>HTTPS enabled by default</li>
+            </ul>
+            <a href="#main-content" class="btn btn-outline">Choose Starter</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured">
+            <span class="badge badge-primary pricing-badge">Popular</span>
+            <div>
+              <h3>Portfolio</h3>
+              <p class="text-sm mt-2">For student portfolios and team demos.</p>
+            </div>
+            <div class="pricing-price">$5 <span>/ month</span></div>
+            <ul class="pricing-features">
+              <li>Everything in Starter</li>
+              <li>Custom domain support</li>
+              <li>Preview deployments on PRs</li>
+              <li>Automatic asset caching</li>
+            </ul>
+            <a href="#main-content" class="btn btn-primary">Choose Portfolio</a>
+          </article>
+
+          <article class="pricing-card">
+            <div>
+              <h3>Department</h3>
+              <p class="text-sm mt-2">Shared labs and course showcases.</p>
+            </div>
+            <div class="pricing-price">$19 <span>/ month</span></div>
+            <ul class="pricing-features">
+              <li>Unlimited course sites</li>
+              <li>Team access controls</li>
+              <li>Priority uptime monitoring</li>
+            </ul>
+            <a href="#main-content" class="btn btn-outline">Contact Lab Admin</a>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: none; padding-top: 0;">
+        <span>CSE6 Web Lab • Tables &amp; Pricing</span>
+        <a href="../index.html" class="link">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

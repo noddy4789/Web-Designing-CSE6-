@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Components — CSE6 Web Lab</title>
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">WD</span>
+        <span>CSE6 Web Lab</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">Menu</label>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="components.html" aria-current="page">Components</a>
+        <a href="layouts.html">Layouts</a>
+        <a href="forms.html">Forms</a>
+        <a href="tables.html">Tables</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="typography.html">Typography</a>
+        <a href="animations.html">Animations</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-sub">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb mb-4">
+          <li><a href="../index.html">Home</a></li>
+          <li aria-current="page">Components</li>
+        </ol>
+      </nav>
+      <h1>UI Components Library</h1>
+      <p class="hero-subtitle mt-2">Reusable buttons, status badges, contextual alerts, pure-CSS tabs, accordions, modals, and tooltips.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container flex-col gap-8">
+      <section class="surface p-6">
+        <h2 class="mb-4">Buttons</h2>
+        <div class="btn-group mb-4">
+          <button type="button" class="btn btn-primary">Primary</button>
+          <button type="button" class="btn btn-secondary">Secondary</button>
+          <button type="button" class="btn btn-outline">Outline</button>
+          <button type="button" class="btn btn-ghost">Ghost</button>
+          <button type="button" class="btn btn-danger">Danger</button>
+          <button type="button" class="btn btn-primary" disabled>Disabled</button>
+        </div>
+        <div class="btn-group">
+          <button type="button" class="btn btn-primary btn-sm">Small</button>
+          <button type="button" class="btn btn-primary">Default</button>
+          <button type="button" class="btn btn-primary btn-lg">Large</button>
+          <button type="button" class="btn btn-outline btn-pill">Pill Button</button>
+        </div>
+      </section>
+
+      <section class="surface p-6">
+        <h2 class="mb-4">Badges &amp; Alerts</h2>
+        <div class="flex flex-wrap gap-3 mb-6">
+          <span class="badge badge-primary">HTML5</span>
+          <span class="badge badge-secondary">CSS3</span>
+          <span class="badge badge-success">Completed</span>
+          <span class="badge badge-warning">In Review</span>
+          <span class="badge badge-danger">Blocked</span>
+          <span class="badge badge-neutral">Draft</span>
+        </div>
+        <div class="flex-col gap-3">
+          <div class="alert alert-info"><strong>Info:</strong> All interactive patterns on this page run without JavaScript.</div>
+          <div class="alert alert-success"><strong>Success:</strong> Dark mode tokens adapt automatically via <code>prefers-color-scheme</code>.</div>
+          <div class="alert alert-warning"><strong>Warning:</strong> Keyboard focus styles should always remain clearly visible.</div>
+          <div class="alert alert-danger"><strong>Error:</strong> Missing alt text or low contrast reduces accessibility.</div>
+        </div>
+      </section>
+
+      <section class="surface p-6">
+        <h2 class="mb-4">Pure-CSS Tabs</h2>
+        <div class="tabs">
+          <input type="radio" name="demo-tab" id="tab-1" checked />
+          <label for="tab-1" class="tab-label">HTML Structure</label>
+          <div class="tab-panel">
+            <p>Use semantic tags such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code> to give documents clear meaning.</p>
+          </div>
+
+          <input type="radio" name="demo-tab" id="tab-2" />
+          <label for="tab-2" class="tab-label">CSS Selectors</label>
+          <div class="tab-panel">
+            <p>These tabs combine hidden radio inputs with the <code>:checked</code> pseudo-class and adjacent sibling combinator (<code>+</code>).</p>
+          </div>
+
+          <input type="radio" name="demo-tab" id="tab-3" />
+          <label for="tab-3" class="tab-label">Accessibility</label>
+          <div class="tab-panel">
+            <p>Native labels expand clickable hit targets and link each control cleanly to its input element.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="surface p-6">
+        <h2 class="mb-4">Accordion &amp; Progress Bars</h2>
+        <div class="grid grid-2">
+          <div class="accordion">
+            <details class="accordion-item" open>
+              <summary>How does this accordion work?</summary>
+              <div class="accordion-body">It uses the native HTML5 <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> elements styled with CSS.</div>
+            </details>
+            <details class="accordion-item">
+              <summary>Is it keyboard accessible?</summary>
+              <div class="accordion-body">Yes! Native disclosure widgets support Enter, Space, and screen reader state announcements automatically.</div>
+            </details>
+            <details class="accordion-item">
+              <summary>Does it print cleanly?</summary>
+              <div class="accordion-body">Our <code>print.css</code> stylesheet removes shadows and interactive overlays on paper.</div>
+            </details>
+          </div>
+
+          <div class="flex-col gap-4 justify-center">
+            <div>
+              <div class="flex justify-between text-sm mb-2">
+                <span class="font-semibold">HTML5 Semantics</span>
+                <span class="text-muted">95%</span>
+              </div>
+              <div class="progress"><div class="progress-bar progress-bar--success" style="width: 95%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-2">
+                <span class="font-semibold">CSS Grid &amp; Flexbox</span>
+                <span class="text-muted">82%</span>
+              </div>
+              <div class="progress"><div class="progress-bar" style="width: 82%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-2">
+                <span class="font-semibold">Responsive Polish</span>
+                <span class="text-muted">68%</span>
+              </div>
+              <div class="progress"><div class="progress-bar progress-bar--warning" style="width: 68%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="surface p-6">
+        <h2 class="mb-4">Modal, Tooltips &amp; Pagination</h2>
+        <div class="flex flex-wrap items-center justify-between gap-6">
+          <div class="flex flex-wrap items-center gap-6">
+            <a href="#css-modal" class="btn btn-primary">Open CSS Modal</a>
+            <span class="tooltip font-semibold" tabindex="0" data-tooltip="Pure CSS via ::after and data-tooltip">
+              Hover or focus for tooltip
+            </span>
+          </div>
+          <nav aria-label="Pagination example">
+            <ul class="pagination">
+              <li><a href="#main-content" class="page-link" aria-label="Previous">&laquo;</a></li>
+              <li><a href="#main-content" class="page-link">1</a></li>
+              <li><a href="#main-content" class="page-link is-active" aria-current="page">2</a></li>
+              <li><a href="#main-content" class="page-link">3</a></li>
+              <li><a href="#main-content" class="page-link" aria-label="Next">&raquo;</a></li>
+            </ul>
+          </nav>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="css-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <h2 id="modal-title">Pure-CSS Modal Dialog</h2>
+      <p class="mt-3 text-sm">This dialog opens and closes using the CSS <code>:target</code> pseudo-class with zero JavaScript event handlers.</p>
+      <div class="btn-group mt-6">
+        <a href="#main-content" class="btn btn-primary">Close Modal</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: none; padding-top: 0;">
+        <span>CSE6 Web Lab • Components</span>
+        <a href="../index.html" class="link">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

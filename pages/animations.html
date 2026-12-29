@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animations — CSE6 Web Lab</title>
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">WD</span>
+        <span>CSE6 Web Lab</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">Menu</label>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="components.html">Components</a>
+        <a href="layouts.html">Layouts</a>
+        <a href="forms.html">Forms</a>
+        <a href="tables.html">Tables</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="typography.html">Typography</a>
+        <a href="animations.html" aria-current="page">Animations</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-sub">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb mb-4">
+          <li><a href="../index.html">Home</a></li>
+          <li aria-current="page">Animations</li>
+        </ol>
+      </nav>
+      <h1>CSS Animations &amp; Transitions</h1>
+      <p class="hero-subtitle mt-2">Pure CSS keyframes, hover effects, loading spinners, and skeleton loaders honoring <code>prefers-reduced-motion</code>.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container flex-col gap-8">
+      <section class="grid grid-3">
+        <div class="card hover-lift">
+          <span class="card-meta">Transition</span>
+          <h3 class="card-title">Hover Lift</h3>
+          <p class="text-sm">Hover over this card to elevate it with a smooth vertical translate and deeper shadow.</p>
+        </div>
+        <div class="card hover-glow">
+          <span class="card-meta">Transition</span>
+          <h3 class="card-title">Hover Glow</h3>
+          <p class="text-sm">Hover to highlight the card border with a soft primary focus ring.</p>
+        </div>
+        <div class="card anim-float">
+          <span class="card-meta">Keyframe</span>
+          <h3 class="card-title">Gentle Float</h3>
+          <p class="text-sm">Runs a subtle looping vertical motion using CSS <code>@keyframes floatSlow</code>.</p>
+        </div>
+      </section>
+
+      <section class="grid grid-2">
+        <div class="surface p-6">
+          <h2 class="mb-4">Loaders &amp; Pulse</h2>
+          <div class="flex flex-wrap items-center gap-6">
+            <div class="spinner" role="status" aria-label="Loading"></div>
+            <div class="spinner spinner-sm" role="status" aria-label="Loading small"></div>
+            <span class="badge badge-primary anim-pulse">Live Status</span>
+          </div>
+        </div>
+        <div class="surface p-6">
+          <h2 class="mb-4">Skeleton Shimmer</h2>
+          <div class="flex-col gap-3">
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton"></div>
+            <div class="skeleton skeleton-short"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: none; padding-top: 0;">
+        <span>CSE6 Web Lab • Animations</span>
+        <a href="../index.html" class="link">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

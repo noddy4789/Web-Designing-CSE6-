@@ -1,0 +1,38 @@
+/* Print-Friendly Stylesheet Rules */
+
+@media print {
+  .site-header,
+  .site-footer,
+  .btn,
+  .modal-overlay,
+  .lightbox,
+  .nav-toggle-label {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+    color: #000000;
+    font-size: 11pt;
+  }
+
+  .container,
+  .container-narrow {
+    width: 100%;
+    max-width: none;
+  }
+
+  .card,
+  .table-wrap,
+  .surface {
+    box-shadow: none;
+    border-color: #999999;
+    break-inside: avoid;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    color: #444444;
+  }
+}

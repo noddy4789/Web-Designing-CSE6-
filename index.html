@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Designing CSE6 — HTML5 &amp; CSS3 Showcase</title>
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">WD</span>
+        <span>CSE6 Web Lab</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">Menu</label>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="pages/components.html">Components</a>
+        <a href="pages/layouts.html">Layouts</a>
+        <a href="pages/forms.html">Forms</a>
+        <a href="pages/tables.html">Tables</a>
+        <a href="pages/gallery.html">Gallery</a>
+        <a href="pages/typography.html">Typography</a>
+        <a href="pages/animations.html">Animations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container anim-fade-in">
+        <span class="badge badge-primary">HTML5 &amp; CSS3 • Zero JavaScript</span>
+        <h1 class="hero-title">Clean, responsive web design built with pure HTML &amp; CSS.</h1>
+        <p class="hero-subtitle">
+          A modular showcase for the Web Designing CSE6 coursework featuring design tokens,
+          responsive CSS Grid &amp; Flexbox layouts, accessible forms, data tables, pure-CSS
+          interactive components, keyframe animations, and automatic dark mode.
+        </p>
+        <div class="btn-group mt-6">
+          <a href="pages/components.html" class="btn btn-primary btn-lg">Explore Components</a>
+          <a href="pages/layouts.html" class="btn btn-outline btn-lg">View Layout Lab</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Modules</span>
+          <h2>Explore the 7 showcase pages</h2>
+          <p>Every module shares one modular stylesheet architecture under <code>css/</code> with zero external frameworks.</p>
+        </div>
+
+        <div class="grid grid-auto">
+          <article class="card">
+            <span class="card-meta">01 • UI Library</span>
+            <h3 class="card-title">Components</h3>
+            <p class="text-sm">Buttons, cards, badges, alerts, pure-CSS tabs, accordions, modals, tooltips, and pagination.</p>
+            <div class="card-footer">
+              <span class="badge badge-neutral">components.css</span>
+              <a href="pages/components.html" class="link text-sm font-semibold">Open →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">02 • Grid &amp; Flex</span>
+            <h3 class="card-title">Layouts</h3>
+            <p class="text-sm">Responsive multi-column grids, sidebar layout, holy-grail page skeleton, and bento grid patterns.</p>
+            <div class="card-footer">
+              <span class="badge badge-neutral">layout.css</span>
+              <a href="pages/layouts.html" class="link text-sm font-semibold">Open →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">03 • Accessibility</span>
+            <h3 class="card-title">Forms</h3>
+            <p class="text-sm">Semantic fieldsets, HTML5 validation styling, pure-CSS toggle switches, and selectable radio cards.</p>
+            <div class="card-footer">
+              <span class="badge badge-neutral">forms.css</span>
+              <a href="pages/forms.html" class="link text-sm font-semibold">Open →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">04 • Data &amp; Plans</span>
+            <h3 class="card-title">Tables &amp; Pricing</h3>
+            <p class="text-sm">Scrollable weekly schedule matrix, striped student roster, and responsive pricing comparison cards.</p>
+            <div class="card-footer">
+              <span class="badge badge-neutral">tables.css</span>
+              <a href="pages/tables.html" class="link text-sm font-semibold">Open →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">05 • Media Grid</span>
+            <h3 class="card-title">Gallery</h3>
+            <p class="text-sm">Responsive aspect-ratio card gallery with pure-CSS <code>:target</code> lightbox overlays.</p>
+            <div class="card-footer">
+              <span class="badge badge-neutral">gallery.css</span>
+              <a href="pages/gallery.html" class="link text-sm font-semibold">Open →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">06 • Editorial</span>
+            <h3 class="card-title">Typography</h3>
+            <p class="text-sm">Modular type scale, code blocks, keycaps, blockquotes, and a readable article layout.</p>
+            <div class="card-footer">
+              <span class="badge badge-neutral">base.css</span>
+              <a href="pages/typography.html" class="link text-sm font-semibold">Open →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">07 • Motion</span>
+            <h3 class="card-title">Animations</h3>
+            <p class="text-sm">Keyframe entrances, floating motion, spinners, skeleton loaders, and reduced-motion safeguards.</p>
+            <div class="card-footer">
+              <span class="badge badge-neutral">animations.css</span>
+              <a href="pages/animations.html" class="link text-sm font-semibold">Open →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-4">
+          <div class="surface p-6 text-center">
+            <div class="font-bold text-primary" style="font-size: var(--text-3xl);">16</div>
+            <div class="text-sm text-muted mt-2">Modular CSS files</div>
+          </div>
+          <div class="surface p-6 text-center">
+            <div class="font-bold text-secondary" style="font-size: var(--text-3xl);">8</div>
+            <div class="text-sm text-muted mt-2">Semantic HTML5 pages</div>
+          </div>
+          <div class="surface p-6 text-center">
+            <div class="font-bold text-primary" style="font-size: var(--text-3xl);">0</div>
+            <div class="text-sm text-muted mt-2">JavaScript dependencies</div>
+          </div>
+          <div class="surface p-6 text-center">
+            <div class="font-bold text-secondary" style="font-size: var(--text-3xl);">100%</div>
+            <div class="text-sm text-muted mt-2">Responsive &amp; print-ready</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="surface p-8">
+          <div class="section-header mb-6">
+            <span class="section-eyebrow">Architecture</span>
+            <h2>How the stylesheet is organized</h2>
+          </div>
+          <div class="grid grid-3">
+            <div>
+              <h3 class="mb-2">1. Foundations</h3>
+              <p class="text-sm"><code>reset.css</code>, <code>variables.css</code>, <code>base.css</code>, and <code>themes.css</code> establish tokens, defaults, and automatic dark mode.</p>
+            </div>
+            <div>
+              <h3 class="mb-2">2. Structure &amp; UI</h3>
+              <p class="text-sm"><code>layout.css</code>, <code>navigation.css</code>, <code>buttons.css</code>, <code>components.css</code>, <code>forms.css</code>, <code>tables.css</code>, and <code>gallery.css</code>.</p>
+            </div>
+            <div>
+              <h3 class="mb-2">3. Polish &amp; Output</h3>
+              <p class="text-sm"><code>animations.css</code>, <code>utilities.css</code>, <code>responsive.css</code>, and <code>print.css</code> adapt every page to screen and paper.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-mark">WD</span>
+            <span>CSE6 Web Lab</span>
+          </a>
+          <p class="text-sm mt-4">A pure HTML5 &amp; CSS3 coursework showcase built for Web Designing CSE6.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="pages/components.html">Components</a></li>
+            <li><a href="pages/layouts.html">Layouts</a></li>
+            <li><a href="pages/forms.html">Forms</a></li>
+            <li><a href="pages/tables.html">Tables &amp; Pricing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">More</h3>
+          <ul class="footer-links">
+            <li><a href="pages/gallery.html">Gallery</a></li>
+            <li><a href="pages/typography.html">Typography</a></li>
+            <li><a href="pages/animations.html">Animations</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Web-Designing-CSE6- • Built with semantic HTML5 &amp; modular CSS3</span>
+        <span>Supports light, dark &amp; print media</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

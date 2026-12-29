@@ -1,0 +1,61 @@
+/* Automatic Dark Mode Theme via prefers-color-scheme */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0b1120;
+    --color-surface: #111827;
+    --color-surface-alt: #1e293b;
+    --color-border: #1e293b;
+    --color-border-strong: #334155;
+    --color-text: #f1f5f9;
+    --color-text-muted: #cbd5e1;
+    --color-text-subtle: #94a3b8;
+
+    --color-primary: #2dd4bf;
+    --color-primary-hover: #14b8a6;
+    --color-primary-soft: rgba(45, 212, 191, 0.16);
+    --color-secondary: #818cf8;
+    --color-secondary-hover: #6366f1;
+    --color-secondary-soft: rgba(129, 140, 248, 0.18);
+
+    --color-success-bg: rgba(21, 128, 61, 0.22);
+    --color-warning-bg: rgba(180, 83, 9, 0.22);
+    --color-danger-bg: rgba(185, 28, 28, 0.22);
+    --color-info-bg: rgba(3, 105, 161, 0.22);
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.55);
+  }
+
+  .site-header {
+    background-color: rgba(17, 24, 39, 0.88);
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    color: #0b1120;
+  }
+
+  .nav-links a[aria-current="page"],
+  .badge-primary,
+  .table-slot-lab,
+  .demo-box--accent {
+    color: #5eead4;
+  }
+
+  .badge-secondary,
+  .table-slot-theory,
+  .demo-box--indigo {
+    color: #c7d2fe;
+  }
+
+  .alert-info { color: #bae6fd; }
+  .alert-success { color: #bbf7d0; }
+  .alert-warning { color: #fde68a; }
+  .alert-danger { color: #fecaca; }
+
+  .table-striped tbody tr:nth-child(even) {
+    background-color: rgba(30, 41, 59, 0.45);
+  }
+}
