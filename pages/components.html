@@ -148,14 +148,44 @@
         </div>
       </section>
 
+      <section class="surface p-6">
+        <h2 class="mb-4">Modal, Tooltips &amp; Pagination</h2>
+        <div class="flex flex-wrap items-center justify-between gap-6">
+          <div class="flex flex-wrap items-center gap-6">
+            <a href="#css-modal" class="btn btn-primary">Open CSS Modal</a>
+            <span class="tooltip font-semibold" tabindex="0" data-tooltip="Pure CSS via ::after and data-tooltip">
+              Hover or focus for tooltip
+            </span>
+          </div>
+          <nav aria-label="Pagination example">
+            <ul class="pagination">
+              <li><a href="#main-content" class="page-link" aria-label="Previous">&laquo;</a></li>
+              <li><a href="#main-content" class="page-link">1</a></li>
+              <li><a href="#main-content" class="page-link is-active" aria-current="page">2</a></li>
+              <li><a href="#main-content" class="page-link">3</a></li>
+              <li><a href="#main-content" class="page-link" aria-label="Next">&raquo;</a></li>
+            </ul>
+          </nav>
+        </div>
+      </section>
     </div>
   </main>
+
+  <div id="css-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <h2 id="modal-title">Pure-CSS Modal Dialog</h2>
+      <p class="mt-3 text-sm">This dialog opens and closes using the CSS <code>:target</code> pseudo-class with zero JavaScript event handlers.</p>
+      <div class="btn-group mt-6">
+        <a href="#main-content" class="btn btn-primary">Close Modal</a>
+      </div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top: 0; border-top: none; padding-top: 0;">
-        <span>CSE6 Web Lab</span>
-        <a href="../index.html" class="link">&larr; Back to Home</a>
+        <span>CSE6 Web Lab • Components</span>
+        <a href="../index.html" class="link">← Back to Home</a>
       </div>
     </div>
   </footer>
