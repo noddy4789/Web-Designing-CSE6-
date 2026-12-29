@@ -114,3 +114,21 @@
 .skeleton-short {
   width: 40%;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-fade-in,
+  .anim-float,
+  .anim-pulse,
+  .spinner,
+  .skeleton {
+    animation: none;
+  }
+
+  .hover-lift,
+  .hover-glow,
+  .card,
+  .btn,
+  .gallery-card {
+    transition: none;
+  }
+}
