@@ -1,0 +1,94 @@
+/* Responsive Gallery Grid & Pure-CSS Lightbox */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-5);
+}
+
+.gallery-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.gallery-thumb {
+  aspect-ratio: 16 / 10;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: var(--text-lg);
+  letter-spacing: -0.01em;
+  overflow: hidden;
+}
+
+.gallery-thumb--teal { background: linear-gradient(135deg, #0d9488, #14b8a6); }
+.gallery-thumb--indigo { background: linear-gradient(135deg, #4f46e5, #6366f1); }
+.gallery-thumb--slate { background: linear-gradient(135deg, #0f172a, #334155); }
+.gallery-thumb--amber { background: linear-gradient(135deg, #d97706, #f59e0b); }
+.gallery-thumb--rose { background: linear-gradient(135deg, #be123c, #f43f5e); }
+.gallery-thumb--sky { background: linear-gradient(135deg, #0369a1, #38bdf8); }
+
+.gallery-caption {
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+/* Pure-CSS Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  background-color: rgba(15, 23, 42, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--transition-base), visibility var(--transition-base);
+}
+
+.lightbox:target {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.lightbox-content {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  width: min(100%, 640px);
+  box-shadow: var(--shadow-lg);
+}
+
+.lightbox-art {
+  aspect-ratio: 16 / 9;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  font-size: var(--text-3xl);
+  font-weight: 800;
+}
+
+.lightbox-meta {
+  padding: var(--space-6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+}
